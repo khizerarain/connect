@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>connect</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <header>
+      <div>
+        <h1>connect</h1>
+        <p class="tagline">Your feed, minus the AI filler.</p>
+      </div>
+      <label class="switch" title="Turn connect on or off">
+        <input type="checkbox" id="enabled" />
+        <span></span>
+      </label>
+    </header>
+
+    <section class="stats">
+      <div>
+        <strong id="hidden">–</strong>
+        <span>hidden this session</span>
+      </div>
+      <div>
+        <strong id="total">0</strong>
+        <span>hidden all time</span>
+      </div>
+    </section>
+    <p class="site-note" id="site-note"></p>
+
+    <section>
+      <label class="row" for="sensitivity">
+        <span>Sensitivity</span>
+        <span id="sensitivity-label" class="muted"></span>
+      </label>
+      <input type="range" id="sensitivity" min="0" max="100" step="5" />
+      <div class="range-ends"><span>Only obvious</span><span>Strict</span></div>
+    </section>
+
+    <section>
+      <span class="row">Flagged posts</span>
+      <div class="segmented">
+        <label><input type="radio" name="mode" value="hide" /><span>Collapse</span></label>
+        <label><input type="radio" name="mode" value="blur" /><span>Blur</span></label>
+      </div>
+    </section>
+
+    <section class="checks">
+      <label><input type="checkbox" id="site-linkedin" /> LinkedIn</label>
+      <label><input type="checkbox" id="site-x" /> X</label>
+      <label><input type="checkbox" id="showScores" /> Show score on every post</label>
+    </section>
+
+    <footer>
+      <span id="learning" class="muted"></span>
+      <button id="reset" type="button">Reset learning</button>
+    </footer>
+    <p class="privacy">All processing happens on your device. Nothing is sent anywhere.</p>
+
+    <script src="popup.js"></script>
+  </body>
+</html>
