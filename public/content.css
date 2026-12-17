@@ -16,6 +16,18 @@
 .connect-ui {
   font: 13px/1.4 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif !important;
   box-sizing: border-box;
+  grid-column: 1 / -1;
+  width: 100%;
+}
+
+/* X lays the tweet out as a row. Force our controls onto their own line. */
+article[data-testid="tweet"] {
+  flex-wrap: wrap !important;
+}
+article[data-testid="tweet"] > .connect-ui {
+  flex: 0 0 100% !important;
+  width: 100% !important;
+  max-width: 100% !important;
 }
 
 .connect-bar {
